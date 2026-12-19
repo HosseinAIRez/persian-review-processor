@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Testing
+.pytest_cache/
+.tox/
+
+# Virtual environments
+.venv/
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+
+# Local experimental files
+reviews.txt
+empty.txt
+error.txt
+review_one.txt
