@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 
 
-DEFAULT_MAX_LENGTH = 300
+DEFAULT_MAX_LENGTH = 200
 
 CHARACTER_MAP = str.maketrans({
     "ي": "ی",
